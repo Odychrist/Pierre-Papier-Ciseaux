@@ -1,5 +1,6 @@
 const resultElement = document.querySelector(".js-result-div");
 const restartElement = document.querySelector(".js-restart-button");
+let style = "";
 let score = JSON.parse(localStorage.getItem("score"));
 
 if (score === null) {
@@ -31,40 +32,47 @@ function playGame(playerMove) {
   if (playerMove == computerMove) {
     result = "Tie";
     score.ties += 1;
+    style = "";
   }
 
   // Rock result
   if (playerMove === "✊" && computerMove === "🖐") {
     result = "Lose";
     score.loses += 1;
+    style = "result-bad";
   } else if (playerMove === "✊" && computerMove === "✌") {
     result = "Win";
     score.wins += 1;
+    style = "result-good";
   }
 
   // Paper result
   if (playerMove === "🖐" && computerMove === "✌") {
     result = "Lose";
     score.loses += 1;
+    style = "result-bad";
   } else if (playerMove === "🖐" && computerMove === "✊") {
     result = "Win";
     score.wins += 1;
+    style = "result-good";
   }
 
   // Scissors result
   if (playerMove === "✌" && computerMove === "✊") {
     result = "Lose";
     score.loses += 1;
+    style = "result-bad";
   } else if (playerMove === "✌" && computerMove === "🖐") {
     result = "Win";
     score.wins += 1;
+    style = "result-good";
   }
 
   localStorage.setItem("score", JSON.stringify(score));
 
   html = `
     <p>You ${playerMove} - ${computerMove} Computer</p>
-    <p>You ${result}</p>
+    <p class=${style}>You ${result}</p>
     <p>Wins : ${score.wins}, Loses : ${score.loses}, Ties : ${score.ties}</p>
   `;
 
