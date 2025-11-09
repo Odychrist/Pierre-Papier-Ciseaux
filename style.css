@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.game-div {
+  background-color: rgb(48, 47, 47);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgb(31, 30, 30);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.button-div {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.button {
+  font-size: 45px;
+  border: 2px solid white;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  /* margin-bottom: 20px; */
+}
+
+.result-div {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.result-good {
+  color: rgb(61, 156, 61);
+  font-weight: bolder;
+}
+
+.result-bad {
+  color: rgb(139, 41, 54);
+  font-weight: bolder;
+}
