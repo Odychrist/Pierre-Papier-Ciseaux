@@ -44,6 +44,8 @@ body {
   /* margin-bottom: 20px; */
 }
 
+
+
 .result-div {
   font-size: 20px;
   display: flex;
@@ -75,4 +77,22 @@ body {
 .restart-button:hover {
   background-color: rgb(2, 77, 2);
   border: 1px solid rgb(2, 77, 2);
+}
+
+@media (max-width: 600px) {
+  .button-div {
+  gap: 5px;
+}
+
+.button {
+  font-size: 35px;
+  width: 70px;
+  height: 70px;
+  cursor: pointer;
+  /* margin-bottom: 20px; */
+}
+
+.title {
+  font-size: 25px;
+}
 }
